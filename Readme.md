@@ -7,11 +7,9 @@ Implementación en Java del método de Euler y del método de Runge-Kutta de 4to
 - `src/MetodoEuler.java`: resuelve la EDO y' = x - y y permite variar el tamaño de paso h (por ejemplo, 0.1, 0.05 y 0.01).
 - `src/MetodoRungeKutta.java`: resuelve la EDO y' = x + y mediante el método RK4.
 
-## Clonar, compilar y ejecutar desde la terminal
+## Compilar y ejecutar desde la terminal
 
 ```bash
-git clone <url-del-repositorio>
-cd <carpeta-del-repositorio>
 cd src
 javac MetodoEuler.java MetodoRungeKutta.java
 java MetodoEuler
